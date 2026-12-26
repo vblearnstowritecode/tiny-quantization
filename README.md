@@ -27,4 +27,4 @@ Real weights crowd tightly near `0` (97.5% within `±0.1`) with rare outliers at
 
 Want to install dependencies, run all 25 days of scripts, and execute every test?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
